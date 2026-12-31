@@ -1,0 +1,246 @@
+/* ==========================================================================
+   Vansh Padole — Responsive Layout Rules
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 64px;
+    text-align: center;
+  }
+
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-subtitle-wrap {
+    justify-content: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-cta-group,
+  .hero-socials {
+    justify-content: center;
+  }
+
+  .project-card,
+  .project-reverse {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .project-reverse .project-media {
+    order: 0;
+  }
+
+  .project-reverse .project-body {
+    order: 0;
+  }
+
+  .about-grid,
+  .education-layout,
+  .resume-wrapper,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 920px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .hamburger-btn {
+    display: inline-flex;
+  }
+
+  .section {
+    padding: 82px 0;
+  }
+
+  .scroll-cue {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  :root {
+    --header-height: 68px;
+  }
+
+  .section {
+    padding: 68px 0;
+  }
+
+  .section-header {
+    margin-bottom: 36px;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding: calc(var(--header-height) + 32px) 0 56px;
+  }
+
+  .hero-title {
+    font-size: 2.35rem;
+  }
+
+  .hero-subtitle-wrap {
+    min-height: 58px;
+    align-items: flex-start;
+  }
+
+  .hero-cta-group {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .avatar-stage {
+    max-width: 310px;
+    aspect-ratio: auto;
+    min-height: 382px;
+    padding-bottom: 112px;
+  }
+
+  .avatar-halo {
+    width: 224px;
+    height: 224px;
+  }
+
+  .orbit-outer {
+    width: 266px;
+    height: 266px;
+  }
+
+  .vp-avatar-frame {
+    width: 184px;
+    height: 184px;
+  }
+
+  .vp-monogram {
+    font-size: 3.9rem;
+  }
+
+  .badge-top-left {
+    top: 6px;
+    left: 0;
+  }
+
+  .badge-top-right {
+    top: 28px;
+    right: 0;
+  }
+
+  .badge-bottom-left {
+    bottom: 142px;
+    left: 0;
+  }
+
+  .hero-terminal-card {
+    left: 50%;
+    right: auto;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: min(286px, 95%);
+  }
+
+  .about-copy,
+  .timeline-card,
+  .resume-wrapper,
+  .contact-form,
+  .project-card {
+    padding: 22px;
+  }
+
+  .skills-grid,
+  .form-row,
+  .modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-doc {
+    padding: 20px;
+  }
+
+  .resume-doc-header {
+    flex-direction: column;
+  }
+
+  .browser-topbar {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .media-badge {
+    margin-left: 0;
+  }
+
+  .project-actions .btn,
+  .form-actions .btn {
+    width: 100%;
+  }
+
+  .project-link-status {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .back-to-top {
+    right: 16px;
+    bottom: 16px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .modal-overlay {
+    padding: 12px;
+  }
+
+  .modal-header,
+  .modal-body {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 390px) {
+  .brand-text {
+    font-size: 1rem;
+  }
+
+  .hero-title {
+    font-size: 2.05rem;
+  }
+
+  .float-badge {
+    font-size: 0.68rem;
+    padding: 6px 10px;
+  }
+
+  .status-pill {
+    font-size: 0.74rem;
+    padding: 6px 11px;
+  }
+}
